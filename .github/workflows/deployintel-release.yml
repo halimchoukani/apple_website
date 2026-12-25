@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: Notify DeployIntel of new release
         run: |
-          curl -s -X POST "https://ab5e-197-9-157-139.ngrok-free.app/" \
+          curl -s -X POST "https://ab5e-197-9-157-139.ngrok-free.app/api/v1/releases" \
             -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhMjZjNjc3Zi01NmQ1LTQ2ZjktOTgzMC0zZDExMmNlNzA4YzQiLCJlbWFpbCI6ImhhbGltLmNob3VrYW5pQGdtYWlsLmNvbSIsInJvbGUiOiJERVZFTE9QRVIiLCJwcm9qZWN0SWQiOiI5ODljNmE0OS0yNWE2LTQ4ODAtOTdlOS1iMmZjYjQ4ZGUxY2EiLCJ0eXBlIjoiQ0lDRCIsImlhdCI6MTc5ODIxMTI5NSwiZXhwIjoxODI5NzQ3Mjk1fQ.WsIbqW7Rje4pChGSoeVJDE9xtrzw5V1PoU9V-pkF4cFeS7ABS8DgO3uY7QERQ15AW9ugqwCjUjL6lcLYBCHDWQ" \
             -H "Content-Type: application/json" \
             -d '{
