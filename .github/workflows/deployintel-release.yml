@@ -9,8 +9,8 @@ jobs:
     steps:
       - name: Notify DeployIntel of new release
         run: |
-          curl -s -X POST "https://f88e-41-225-201-152.ngrok-free.app/api/v1/releases" \
-            -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiI5NWQ0OWQ4My1mN2YxLTQyODMtYTA5Ny01YWY4NzdiZjMwMDUiLCJlbWFpbCI6ImhhbGltLmNob3VrYW5pQGdtYWlsLmNvbSIsInJvbGUiOiJERVZFTE9QRVIiLCJwcm9qZWN0SWQiOiIxNjU3NDdjMC00NWJhLTRhMzctYTIyYy1lZjdkMWVlNTQxYjQiLCJ0eXBlIjoiQ0lDRCIsImlhdCI6MTc5NDc1NDMwMSwiZXhwIjoxODI2MjkwMzAxfQ.X0OhcSbGn05z2XOIiFCcaZyylIcfKVGwwgQjNIDQ3Lr2Aau8R9O6eucACUBBhPlcj45C3hBKxhKMAzE6P_DSuA" \
+          curl -s -X POST "https://ab5e-197-9-157-139.ngrok-free.app/" \
+            -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhMjZjNjc3Zi01NmQ1LTQ2ZjktOTgzMC0zZDExMmNlNzA4YzQiLCJlbWFpbCI6ImhhbGltLmNob3VrYW5pQGdtYWlsLmNvbSIsInJvbGUiOiJERVZFTE9QRVIiLCJwcm9qZWN0SWQiOiI5ODljNmE0OS0yNWE2LTQ4ODAtOTdlOS1iMmZjYjQ4ZGUxY2EiLCJ0eXBlIjoiQ0lDRCIsImlhdCI6MTc5ODIxMTI5NSwiZXhwIjoxODI5NzQ3Mjk1fQ.WsIbqW7Rje4pChGSoeVJDE9xtrzw5V1PoU9V-pkF4cFeS7ABS8DgO3uY7QERQ15AW9ugqwCjUjL6lcLYBCHDWQ" \
             -H "Content-Type: application/json" \
             -d '{
                   "projectId": "165747c0-45ba-4a37-a22c-ef7d1ee541b4",
